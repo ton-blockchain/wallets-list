@@ -16,7 +16,13 @@
         "url": "https://tonbridge.telegram.org"
       }
     ],
-    "platforms": ["ios", "android", "macos", "windows", "linux"],
+    "platforms": [
+      "ios",
+      "android",
+      "macos",
+      "windows",
+      "linux"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -25,7 +31,11 @@
       },
       {
         "name": "SignData",
-        "types": ["text", "binary", "cell"]
+        "types": [
+          "text",
+          "binary",
+          "cell"
+        ]
       }
     ]
   },
@@ -59,7 +69,11 @@
       },
       {
         "name": "SignData",
-        "types": ["text", "binary", "cell"]
+        "types": [
+          "text",
+          "binary",
+          "cell"
+        ]
       }
     ]
   },
@@ -75,7 +89,13 @@
         "url": "https://walletbot.me/tonconnect-bridge/bridge"
       }
     ],
-    "platforms": ["ios", "android", "macos", "windows", "linux"],
+    "platforms": [
+      "ios",
+      "android",
+      "macos",
+      "windows",
+      "linux"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -84,7 +104,11 @@
       },
       {
         "name": "SignData",
-        "types": ["text", "binary", "cell"]
+        "types": [
+          "text",
+          "binary",
+          "cell"
+        ]
       }
     ]
   },
@@ -122,7 +146,11 @@
       },
       {
         "name": "SignData",
-        "types": ["text", "binary", "cell"]
+        "types": [
+          "text",
+          "binary",
+          "cell"
+        ]
       }
     ]
   },
@@ -144,7 +172,15 @@
         "key": "tonkeeper"
       }
     ],
-    "platforms": ["ios", "android", "chrome", "firefox", "macos", "windows", "linux"],
+    "platforms": [
+      "ios",
+      "android",
+      "chrome",
+      "firefox",
+      "macos",
+      "windows",
+      "linux"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -153,7 +189,11 @@
       },
       {
         "name": "SignData",
-        "types": ["text", "binary", "cell"]
+        "types": [
+          "text",
+          "binary",
+          "cell"
+        ]
       }
     ]
   },
@@ -173,7 +213,10 @@
         "url": "https://connect.tonhubapi.com/tonconnect"
       }
     ],
-    "platforms": ["ios", "android"],
+    "platforms": [
+      "ios",
+      "android"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -182,7 +225,11 @@
       },
       {
         "name": "SignData",
-        "types": ["text", "binary", "cell"]
+        "types": [
+          "text",
+          "binary",
+          "cell"
+        ]
       }
     ]
   },
@@ -202,7 +249,11 @@
         "url": "https://ton-connect-bridge.bgwapi.io/bridge"
       }
     ],
-    "platforms": ["ios", "android", "chrome"],
+    "platforms": [
+      "ios",
+      "android",
+      "chrome"
+    ],
     "universal_url": "https://bkcode.vip/ton-connect",
     "features": [
       {
@@ -228,7 +279,14 @@
         "url": "https://wallet.binance.com/tonbridge/bridge"
       }
     ],
-    "platforms":  ["ios", "android", "macos", "windows", "linux", "chrome"],
+    "platforms": [
+      "ios",
+      "android",
+      "macos",
+      "windows",
+      "linux",
+      "chrome"
+    ],
     "universal_url": "https://app.binance.com/cedefi/ton-connect",
     "features": [
       {
@@ -254,7 +312,13 @@
         "url": "https://web3.okx.com/tonbridge/discover/rpc/bridge"
       }
     ],
-    "platforms": ["chrome", "safari", "firefox", "ios", "android"],
+    "platforms": [
+      "chrome",
+      "safari",
+      "firefox",
+      "ios",
+      "android"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -279,7 +343,13 @@
         "url": "https://www.okx.com/tonbridge/discover/rpc/bridge"
       }
     ],
-    "platforms": ["chrome", "safari", "firefox", "ios", "android"],
+    "platforms": [
+      "chrome",
+      "safari",
+      "firefox",
+      "ios",
+      "android"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -304,7 +374,13 @@
         "key": "hotWallet"
       }
     ],
-    "platforms": ["ios", "android", "macos", "windows", "linux"],
+    "platforms": [
+      "ios",
+      "android",
+      "macos",
+      "windows",
+      "linux"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -330,7 +406,11 @@
         "url": "https://api-node.bybit.com/spot/api/web3/bridge/ton/bridge"
       }
     ],
-    "platforms": ["ios", "android", "chrome"],
+    "platforms": [
+      "ios",
+      "android",
+      "chrome"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -356,7 +436,12 @@
         "key": "safepalwallet"
       }
     ],
-    "platforms": ["ios", "android", "chrome", "firefox"],
+    "platforms": [
+      "ios",
+      "android",
+      "chrome",
+      "firefox"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -380,7 +465,10 @@
         "url": "https://dapp.gateio.services/tonbridge_api/bridge/v1"
       }
     ],
-    "platforms": ["ios", "android"],
+    "platforms": [
+      "ios",
+      "android"
+    ],
     "universal_url": "https://gate.onelink.me/Hls0/web3?gate_web3_wallet_universal_type=ton_connect",
     "features": [
       {
@@ -401,7 +489,9 @@
         "key": "openmask"
       }
     ],
-    "platforms": ["chrome"],
+    "platforms": [
+      "chrome"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -422,7 +512,13 @@
         "url": "https://ton-connect-bridge.bgwapi.io/bridge"
       }
     ],
-    "platforms": ["ios", "android", "windows", "macos", "linux"],
+    "platforms": [
+      "ios",
+      "android",
+      "windows",
+      "macos",
+      "linux"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -442,7 +538,10 @@
         "key": "xtonwallet"
       }
     ],
-    "platforms": ["chrome", "firefox"],
+    "platforms": [
+      "chrome",
+      "firefox"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -463,7 +562,13 @@
         "url": "https://ton-connect-bridge.bgwapi.io/bridge"
       }
     ],
-    "platforms": ["ios", "android", "macos", "windows", "linux"],
+    "platforms": [
+      "ios",
+      "android",
+      "macos",
+      "windows",
+      "linux"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -484,7 +589,13 @@
         "url": "https://go-bridge.tomo.inc/bridge"
       }
     ],
-    "platforms": ["ios", "android", "macos", "windows", "linux"],
+    "platforms": [
+      "ios",
+      "android",
+      "macos",
+      "windows",
+      "linux"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -505,7 +616,13 @@
         "url": "https://bridge.mirai.app"
       }
     ],
-    "platforms": ["ios", "android", "macos", "windows", "linux"],
+    "platforms": [
+      "ios",
+      "android",
+      "macos",
+      "windows",
+      "linux"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -514,7 +631,11 @@
       },
       {
         "name": "SignData",
-        "types": ["text", "binary", "cell"]
+        "types": [
+          "text",
+          "binary",
+          "cell"
+        ]
       }
     ]
   },
@@ -530,7 +651,13 @@
         "url": "https://tc.architecton.su/bridge"
       }
     ],
-    "platforms": ["ios", "android", "macos", "windows", "linux"],
+    "platforms": [
+      "ios",
+      "android",
+      "macos",
+      "windows",
+      "linux"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -546,18 +673,18 @@
     "about_url": "https://www.tokenpocket.pro",
     "universal_url": "https://tp-lab.tptool.pro/ton-connect/",
     "bridge": [
-        {
-            "type": "js",
-            "key": "tokenpocket"
-        },
-        {
-            "type": "sse",
-            "url": "https://ton-connect.mytokenpocket.vip/bridge"
-        }
+      {
+        "type": "js",
+        "key": "tokenpocket"
+      },
+      {
+        "type": "sse",
+        "url": "https://ton-connect.mytokenpocket.vip/bridge"
+      }
     ],
     "platforms": [
-        "ios",
-        "android"
+      "ios",
+      "android"
     ],
     "features": [
       {
@@ -577,9 +704,15 @@
       {
         "type": "sse",
         "url": "https://bridge.uxuy.me/bridge"
-     }
+      }
     ],
-    "platforms": ["ios", "android", "macos", "windows", "linux"],
+    "platforms": [
+      "ios",
+      "android",
+      "macos",
+      "windows",
+      "linux"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -602,7 +735,12 @@
         "url": "https://bridge.tonapi.io/bridge"
       }
     ],
-    "platforms": ["ios", "macos", "windows", "linux"],
+    "platforms": [
+      "ios",
+      "macos",
+      "windows",
+      "linux"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -611,7 +749,11 @@
       },
       {
         "name": "SignData",
-        "types": ["text", "binary", "cell"]
+        "types": [
+          "text",
+          "binary",
+          "cell"
+        ]
       }
     ]
   },
@@ -632,7 +774,10 @@
         "url": "https://ton-connect-bridge.echooo.link/bridge"
       }
     ],
-    "platforms": ["ios", "android"],
+    "platforms": [
+      "ios",
+      "android"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -653,7 +798,13 @@
         "url": "https://web3-bridge.kolo.in/bridge"
       }
     ],
-    "platforms": ["ios", "android", "macos", "windows", "linux"],
+    "platforms": [
+      "ios",
+      "android",
+      "macos",
+      "windows",
+      "linux"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -670,16 +821,19 @@
     "universal_url": "https://connect.token.im/link/ton-connect",
     "deepLink": "imtokenv2://link/ton-connect",
     "bridge": [
-       {
-          "type": "sse",
-          "url": "https://connect.token.im/tonbridge"
-       },
-       {
-          "type": "js",
-          "key": "imToken"
-       }
+      {
+        "type": "sse",
+        "url": "https://connect.token.im/tonbridge"
+      },
+      {
+        "type": "js",
+        "key": "imToken"
+      }
     ],
-    "platforms": ["ios", "android"],
+    "platforms": [
+      "ios",
+      "android"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -699,7 +853,9 @@
         "key": "cactuslink_ton"
       }
     ],
-    "platforms": ["chrome"],
+    "platforms": [
+      "chrome"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -707,11 +863,12 @@
         "extraCurrencySupported": false
       },
       {
-          "name": "SignData",
-          "types": [
-            "text", "binary"
-          ]
-        }
+        "name": "SignData",
+        "types": [
+          "text",
+          "binary"
+        ]
+      }
     ]
   },
   {
@@ -725,7 +882,9 @@
         "key": "onekeyTonWallet"
       }
     ],
-    "platforms": ["chrome"],
+    "platforms": [
+      "chrome"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -751,7 +910,11 @@
         "key": "defiway"
       }
     ],
-    "platforms": ["ios", "chrome", "safari"],
+    "platforms": [
+      "ios",
+      "chrome",
+      "safari"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -767,17 +930,22 @@
     "about_url": "https://sparxwallet.com",
     "universal_url": "https://l.sparxwallet.com",
     "bridge": [
-        {
-            "type": "js",
-            "key": "sparx"
-        },
-        {
+      {
+        "type": "js",
+        "key": "sparx"
+      },
+      {
         "type": "sse",
         "url": "https://connect.ton.org/bridge"
-        }
+      }
     ],
-    "platforms": ["ios", "android", "chrome", "firefox"],
-      "features": [
+    "platforms": [
+      "ios",
+      "android",
+      "chrome",
+      "firefox"
+    ],
+    "features": [
       {
         "name": "SendTransaction",
         "maxMessages": 255,
@@ -793,12 +961,15 @@
     "universal_url": "https://connect.stower.money",
     "deepLink": "stower-tc://",
     "bridge": [
-       {
-          "type": "sse",
-          "url": "https://bridge.stower.money/bridge"
-       }
+      {
+        "type": "sse",
+        "url": "https://bridge.stower.money/bridge"
+      }
     ],
-    "platforms": ["ios", "android"],
+    "platforms": [
+      "ios",
+      "android"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -807,66 +978,86 @@
       },
       {
         "name": "SignData",
-        "types": ["text", "binary", "cell"]
+        "types": [
+          "text",
+          "binary",
+          "cell"
+        ]
       }
     ]
   },
   {
-  "app_name": "walletverse",
-  "name": "Walletverse",
-  "image": "https://bridge.walletverse.io/logo.png",
-  "about_url": "https://walletverse.io",
-  "universal_url": "https://bridge.walletverse.io/tonconnect",
-  "deepLink": "walletverse-tc://",
-  "bridge": [
-     {
+    "app_name": "walletverse",
+    "name": "Walletverse",
+    "image": "https://bridge.walletverse.io/logo.png",
+    "about_url": "https://walletverse.io",
+    "universal_url": "https://bridge.walletverse.io/tonconnect",
+    "deepLink": "walletverse-tc://",
+    "bridge": [
+      {
         "type": "sse",
         "url": "https://connect.ton.org/bridge"
-     },
-     {
+      },
+      {
         "type": "js",
         "key": "walletverse"
-     }
-  ],
-  "features": [
-    {
-      "name": "SendTransaction",
-      "maxMessages": 4,
-      "extraCurrencySupported": false
-    },
-    {
-      "name": "SignData",
-      "types": ["text", "binary", "cell"]
-    }
-  ],
-  "platforms": ["ios", "android"]
- },
- {
-  "app_name": "bron",
-  "name": "Bron",
-  "image": "https://cdn.bron.org/static/ton-connect/bron-logo-288.png",
-  "about_url": "https://bron.org",
-  "universal_url": "https://app.bron.org/ton-connect",
-  "deepLink": "bron://ton-connect",
-  "bridge": [
-    {
-      "type": "sse",
-      "url": "https://connect.ton.org/bridge"
-    }
-  ],
-  "platforms": ["ios", "android", "windows", "macos"],
-  "features": [
-    {
-      "name": "SendTransaction",
-      "maxMessages": 4,
-      "extraCurrencySupported": false
-    },
-    {
-      "name": "SignData",
-      "types": ["text", "binary", "cell"]
-    }
-  ]
- },
+      }
+    ],
+    "features": [
+      {
+        "name": "SendTransaction",
+        "maxMessages": 4,
+        "extraCurrencySupported": false
+      },
+      {
+        "name": "SignData",
+        "types": [
+          "text",
+          "binary",
+          "cell"
+        ]
+      }
+    ],
+    "platforms": [
+      "ios",
+      "android"
+    ]
+  },
+  {
+    "app_name": "bron",
+    "name": "Bron",
+    "image": "https://cdn.bron.org/static/ton-connect/bron-logo-288.png",
+    "about_url": "https://bron.org",
+    "universal_url": "https://app.bron.org/ton-connect",
+    "deepLink": "bron://ton-connect",
+    "bridge": [
+      {
+        "type": "sse",
+        "url": "https://connect.ton.org/bridge"
+      }
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "windows",
+      "macos"
+    ],
+    "features": [
+      {
+        "name": "SendTransaction",
+        "maxMessages": 4,
+        "extraCurrencySupported": false
+      },
+      {
+        "name": "SignData",
+        "types": [
+          "text",
+          "binary",
+          "cell"
+        ]
+      }
+    ]
+  },
   {
     "app_name": "giftpass",
     "name": "GiftPass Wallet",
@@ -878,7 +1069,9 @@
         "key": "giftpass"
       }
     ],
-    "platforms": ["chrome"],
+    "platforms": [
+      "chrome"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -899,7 +1092,13 @@
         "url": "https://bridge.wallet.coffee.agency/bridge"
       }
     ],
-    "platforms": ["ios", "android", "macos", "windows", "linux"],
+    "platforms": [
+      "ios",
+      "android",
+      "macos",
+      "windows",
+      "linux"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -919,7 +1118,9 @@
         "key": "guarda"
       }
     ],
-    "platforms": ["chrome"],
+    "platforms": [
+      "chrome"
+    ],
     "features": [
       {
         "name": "SendTransaction",
@@ -928,7 +1129,35 @@
       },
       {
         "name": "SignData",
-        "types": ["text", "binary", "cell"]
+        "types": [
+          "text",
+          "binary",
+          "cell"
+        ]
+      }
+    ]
+  },
+  {
+    "app_name": "nexora",
+    "name": "Nexora TON Wallet",
+    "image": "https://github.com/nexora-ai-pay.png",
+    "about_url": "https://nexora-ai-pay.github.io/nexora-ton-wallet/",
+    "universal_url": "https://nexora-ai-pay.github.io/nexora-ton-wallet/",
+    "bridge": [
+      {
+        "type": "sse",
+        "url": "https://connect.ton.org/bridge"
+      }
+    ],
+    "platforms": [
+      "android",
+      "chrome"
+    ],
+    "features": [
+      {
+        "name": "SendTransaction",
+        "maxMessages": 4,
+        "extraCurrencySupported": false
       }
     ]
   }
