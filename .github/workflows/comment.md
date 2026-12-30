@@ -30,7 +30,7 @@ Follow these steps to submit your wallet for inclusion in the TON Connect list:
 4. **Submit a PR**:  
    * Open a Pull Request (PR) to add your wallet to the TON Connect registry.  
 5. **Notify Us**:  
-   * Reach out to [**@keanu**](https://t.me/keanu) or [**@maiscourt**](https://t.me/maiscourt) on Telegram to confirm your submission.  
+   * Reach out to [**@tonconnectio**](https://t.me/tonconnectio) on Telegram to confirm your submission.  
    * We’ll create a dedicated Telegram chat to coordinate the audit.
 
 ---
@@ -62,4 +62,4 @@ Follow these steps to submit your wallet for inclusion in the TON Connect list:
 ---
 
 We’re excited to collaborate with you and welcome your wallet to the TON ecosystem\! 🚀  
-For questions, please contact [**@keanu**](https://t.me/keanu) or [**@maiscourt**](https://t.me/maiscourt) on Telegram.
+For questions, please contact [**@tonconnectio**](https://t.me/tonconnectio) on Telegram.
