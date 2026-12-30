@@ -931,5 +931,31 @@
         "types": ["text", "binary", "cell"]
       }
     ]
+  },
+  {
+    "app_name": "terius",
+    "name": "Terius",
+    "image": "https://connect.terius.com/tonconnect-icon.png",
+    "about_url": "https://terius.com",
+    "universal_url": "https://connect.terius.com/ton-connect",
+    "deepLink": "terius-tc://",
+    "bridge": [
+      {
+        "type": "sse",
+        "url": "https://bridge.tonapi.io/bridge"
+      }
+    ],
+    "platforms": ["android", "macos", "windows"],
+    "features": [
+      {
+        "name": "SendTransaction",
+        "maxMessages": 4,
+        "extraCurrencySupported": false
+      },
+      {
+        "name": "SignData",
+        "types": ["text", "binary"]
+      }
+    ]
   }
 ]
