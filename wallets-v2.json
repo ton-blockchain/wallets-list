@@ -931,5 +931,26 @@
         "types": ["text", "binary", "cell"]
       }
     ]
+  },
+  {
+    "app_name": "gramly",
+    "name": "Gramly",
+    "image": "https://gram-wallet.abdosaiko1200.workers.dev/icon-288.png",
+    "about_url": "https://t.me/Gramly_WalletBot",
+    "universal_url": "https://t.me/Gramly_WalletBot?attach=wallet",
+    "bridge": [
+      {
+        "type": "sse",
+        "url": "https://bridge.tonapi.io/bridge"
+      }
+    ],
+    "platforms": ["ios", "android", "macos", "windows", "linux"],
+    "features": [
+      {
+        "name": "SendTransaction",
+        "maxMessages": 4,
+        "extraCurrencySupported": false
+      }
+    ]
   }
 ]
