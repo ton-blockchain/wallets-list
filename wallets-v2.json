@@ -937,15 +937,14 @@
     "name": "Gramly",
     "image": "https://gram-wallet.abdosaiko1200.workers.dev/icon-288.png",
     "about_url": "https://t.me/Gramly_WalletBot",
-    "universal_url": "https://t.me/Gramly_WalletBot?attach=wallet",
-    "deepLink": "tg://resolve?domain=Gramly_WalletBot&appname=app",
+    "universal_url": "https://t.me/Gramly_WalletBot",
     "bridge": [
       {
         "type": "sse",
         "url": "https://bridge.tonapi.io/bridge"
       }
     ],
-    "platforms": ["ios", "android"],
+    "platforms": ["android"],
     "features": [
       {
         "name": "SendTransaction",
